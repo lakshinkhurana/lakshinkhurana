@@ -2,7 +2,7 @@
 
 # Lakshin Khurana
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&pause=1500&color=8B8B8B&center=true&vCenter=true&width=460&height=24&lines=B.Tech+ITE+%C2%B7+MAIT+%C2%B7+Class+of+2027;Applied+AI+%2F+ML+%C2%B7+Transformers+%C2%B7+NLP;Currently+interviewing+for+Applied+Scientist+%2F+SDE" alt="tagline"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&pause=1500&color=8B8B8B&center=true&vCenter=true&width=460&height=24&lines=B.Tech+ITE+%C2%B7+MAIT+%C2%B7+Class+of+2027;Applied+AI+%2F+ML+%C2%B7+Developer+Tools;Python+%C2%B7+Swift+%C2%B7+iOS" alt="B.Tech ITE at MAIT, class of 2027. Applied AI, developer tools, and iOS."/>
 
 [Portfolio](https://lakshin-khurana.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/lakshin-khurana-b610402a1/) · [Email](mailto:lakshinkhurana@gmail.com) · [GitHub](https://github.com/lakshinkhurana)
 
@@ -12,7 +12,7 @@
 
 ### About
 
-I build AI systems by reimplementing the papers behind them, not just calling their APIs. Recent work spans a from-scratch Music Transformer, a character-level GPT, and a computer-vision pipeline for traffic-violation detection. Outside of that, I'm deep in C++ DSA and a research-informed lifting split.
+I build ML models, developer tools, and native iOS apps. My projects include a GitHub App that traces how code changes affect callers, a Music Transformer trained on Bach chorales, and an iPhone camera app for shooting RAW. I also practice data structures and algorithms in C++.
 
 <br>
 
@@ -20,19 +20,20 @@ I build AI systems by reimplementing the papers behind them, not just calling th
 
 ![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-111111?style=flat-square&logo=cplusplus&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-111111?style=flat-square&logo=swift&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-111111?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-111111?style=flat-square&logo=tensorflow&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-111111?style=flat-square&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-111111?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-111111?style=flat-square&logo=pandas&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=white)
 
 <br>
 
 ### Projects
 
-- **[Music Transformer](https://github.com/lakshinkhurana/music-transformer)** — From-scratch reimplementation of the Music Transformer paper, trained on 100K+ MIDI tokens to generate Bach-style compositions. Loss 1.83 · Perplexity 6.26.
-- **[NanoGPT](https://github.com/lakshinkhurana/nanoGPT)** — Character-level GPT trained on Shakespeare — tokenization, dataset prep, and training loop built from scratch.
-- **[Workday Automation](https://github.com/lakshinkhurana/workday-automation)** — Python tool that automates repetitive data-handling and reporting workflows.
+- **[Kodeks](https://github.com/lakshinkhurana/kodeks)** — FastAPI GitHub App that combines Python call-graph analysis with Gemini to review pull requests in context and post inline feedback.
+- **[RawCam](https://github.com/lakshinkhurana/rawcam)** — Native Swift camera app that captures Bayer RAW photos as DNG files with manual ISO, shutter speed, and white balance.
+- **[Music Transformer](https://github.com/lakshinkhurana/music-transformer)** — PyTorch implementation trained on JSB Chorales for symbolic music generation. Reported evaluation perplexity was 6.26 with padding excluded.
 
 <br>
 
@@ -64,8 +65,8 @@ I build AI systems by reimplementing the papers behind them, not just calling th
 
 - [x] Transformer architectures from scratch
 - [x] MLOps fundamentals & paper reproduction
-- [ ] Real-world ML failure modes at scale
-- [ ] Research-depth work in NLP
+- [ ] Evaluating LLM-generated code reviews
+- [ ] iOS camera APIs and RAW image processing
 - [x] Advanced graph & DP patterns in C++
 
 <br>
